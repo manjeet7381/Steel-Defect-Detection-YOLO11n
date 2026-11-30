@@ -1,0 +1,6 @@
+path: E:/TITAN/1/Steel-Defect-Detection-YOLO11n-main/data/neu_yolo
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names: ['crazing', 'inclusion', 'patches', 'pitted_surface', 'rolled-in_scale', 'scratches']

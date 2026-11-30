@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+steel_env/
+.venv/
+
+# Dataset - do not upload
+NEU-DET/
+data/neu_yolo/
+*.cache
+
+# Training runs - upload only selected results
+runs/detect/
+runs/steel_defect/
+
+# Model files - managed separately with Git LFS
+*.pt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
