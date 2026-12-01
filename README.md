@@ -375,7 +375,7 @@ Potential applications of this computer vision approach include:
 **Manjeet Sahu**
 
 - GitHub: [@manjeet7381](https://github.com/manjeet7381)
-- LinkedIn: [Manjeet Sahu](https://linkedin.com/in/manjeetsahu-576340211)
+- LinkedIn: [Manjeet Sahu]([https://linkedin.com/in/manjeetsahu-576340211](https://www.linkedin.com/in/manjeet-sahu-576340211/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B%2F%2F395IaQSky1J2vtbGo2yw%3D%3D))
 
 ---
 
